@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261218-044948-C431-DegreeFivePrimitiveNormalPolynomialsPrescribedCoefficients",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "19cdb091d28df3403e1543c83655855c20cc18a63e1646945c36c7f1d0734f9d",
+      "source": {
+        "revision": "61aed22d60f44f7b3eda6f05c58ad8665b0b3069",
+        "path": "README.md",
+        "sha256": "bff98433a73389d309bc19ee57466b2c89120ebb2992a1f696b88d0b6246df55",
+        "authors": [
+          "Kaustav Chatterjee",
+          "Rajendra K. Sharma",
+          "Shailesh K. Tiwari"
+        ],
+        "locator": "arXiv:2501.04999v3, Section 5, page 17, second bullet, degree-five clause. Quantifiers and the coefficient convention are taken from Section 4, page 11.",
+        "prior_credit": "Chatterjee, Sharma and Tiwari pose the question in the cited version."
+      },
+      "reading": {
+        "en": {
+          "statement": "The second bullet of Section 5 asks whether a 3-primitive 1-normal polynomial of degree five or six exists with the last two coefficients prescribed. It leaves the field and pair quantifiers implicit. For the degree-five clause, Section 4 gives the following universal reading.\n\nFor every prime power $q$ with $3\\mid(q^5-1)$ and every pair $a\\in\\mathbb F_q$, $b\\in\\mathbb F_q^\\times$, does there exist a monic irreducible polynomial of degree five over $\\mathbb F_q$ whose coefficient of $X$ is $a$ and whose constant coefficient is $-b$, with a root $x\\in\\mathbb F_{q^5}$ of multiplicative order exactly $(q^5-1)/3$ whose Frobenius conjugates $x,x^q,x^{q^2},x^{q^3},x^{q^4}$ span a space of dimension exactly four over $\\mathbb F_q$?\n\nIn Section 4's element formulation the parameters satisfy $\\operatorname{Tr}_{\\mathbb F_{q^5}/\\mathbb F_q}(x^{-1})=a/b$ and $\\operatorname{N}_{\\mathbb F_{q^5}/\\mathbb F_q}(x)=b$. The actual coefficient pair in degree five is $(a,-b)$.",
+          "title": "Degree-five 3-primitive 1-normal polynomials with two prescribed coefficients",
+          "value": "Makes the range of the base fields and prescribed pairs explicit and expresses exact 1-normality as a dimension condition on the conjugate span."
+        },
+        "zh": {
+          "statement": "第 5 节第二条问，预先指定末两项系数后，是否存在五次或六次的 3-本原 1-正规多项式。该条没有明写域和系数对的量词。对于其中的五次情形，按第 4 节的约定作如下全称解读。\n\n对每个满足 $3\\mid(q^5-1)$ 的素数幂 $q$ 以及每对 $a\\in\\mathbb F_q$、$b\\in\\mathbb F_q^\\times$，是否存在一个 $\\mathbb F_q$ 上的五次首一不可约多项式，其一次项系数为 $a$、常数项为 $-b$，并且它在 $\\mathbb F_{q^5}$ 中有一个根 $x$，使得 $x$ 的乘法阶恰为 $(q^5-1)/3$，且它的 Frobenius 共轭元 $x,x^q,x^{q^2},x^{q^3},x^{q^4}$ 在 $\\mathbb F_q$ 上张成的空间维数恰为四？\n\n在第 4 节的元素表述中，参数满足 $\\operatorname{Tr}_{\\mathbb F_{q^5}/\\mathbb F_q}(x^{-1})=a/b$ 和 $\\operatorname{N}_{\\mathbb F_{q^5}/\\mathbb F_q}(x)=b$。五次情形中实际指定的系数对为 $(a,-b)$。",
+          "title": "预先指定末两项系数的五次 3-本原 1-正规多项式",
+          "value": "明确基域与指定参数对的取值范围，并用共轭元张成空间的维数刻画恰为 1-正规。"
+        }
+      }
+    }
+  }
 }
